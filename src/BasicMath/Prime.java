@@ -23,7 +23,7 @@ public class Prime {
 //        return count;
 //    }
 
-    //Sieve of Eratosthenes - Algorithm to find all prime to n in an efficient time
+    //Sieve of Eratosthenes - Algorithm to find all prime upto n in efficient time
     public static int countPrimes(int n) {
         if (n <= 2) return 0;
         boolean[] primes = new boolean[n + 1];
