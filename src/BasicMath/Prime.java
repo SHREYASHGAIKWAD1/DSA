@@ -5,7 +5,7 @@ import java.util.Arrays;
 public class Prime {
 
     public static boolean isPrime(int n) {
-        for(int i=2; i < n; i++){
+        for(int i=2; i <= n / 2; i++){
             if(n%i==0) {
                 return false;
             }
@@ -13,15 +13,15 @@ public class Prime {
         return true;
     }
 
-//    public static int countPrimes(int n) {
-//        int count = 0;
-//        for(int i=2; i < n; i++){
-//            if(isPrime(i)){
-//                count++;
-//            }
-//        }
-//        return count;
-//    }
+    public static int countPrimesNumbers(int n) {
+        int count = 0;
+        for(int i=2; i < n; i++){
+            if(isPrime(i)){
+                count++;
+            }
+        }
+        return count;
+    }
 
     //Sieve of Eratosthenes - Algorithm to find all prime upto n in efficient time
     public static int countPrimes(int n) {
@@ -45,6 +45,6 @@ public class Prime {
 
     public static void main(String[] args) {
         System.out.println(isPrime(10));
-        System.out.println(countPrimes(10));
+        System.out.println(countPrimesNumbers(10));
     }
 }
